@@ -13,7 +13,7 @@ const PORT = 9333;
 const ROUTES = [
   "/", "/about-us/", "/principals-message/", "/academics/", "/academics/admission-policy/",
   "/campuses/", "/policies/", "/galleries/", "/blog/", "/results/", "/careers/",
-  "/contact-us/", "/2015/11/07/we-welcome-our-new-principal/",
+  "/contact-us/", "/2019/03/15/ali-public-school-and-college-new-campus/",
 ];
 
 let ws, id = 1;

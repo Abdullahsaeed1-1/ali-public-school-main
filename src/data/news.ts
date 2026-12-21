@@ -15,10 +15,10 @@
  *
  * Every post keeps its legacy URL in `path` (`/YYYY/MM/DD/slug/`). That is
  * the canonical address — Google has indexed these for years. Of the 94
- * dated URLs in the legacy sitemap, 79 are here. The other 15 are the
- * WordPress theme's Lorem-ipsum demo posts (14, retired with 410) and the
- * duplicate Principal profile (301 to /principals-message/); see
- * `src/data/legacy-routes.ts`.
+ * dated URLs in the legacy sitemap, 78 are here. The other 16 are the
+ * WordPress theme's Lorem-ipsum demo posts (14, retired with 410) and two
+ * posts about the previous Principal, removed at the school's request (both
+ * 301 to /principals-message/); see `src/data/legacy-routes.ts`.
  */
 
 export type NewsCategory = "News" | "Events";
@@ -806,7 +806,7 @@ export const newsPosts: NewsPost[] = [
     title: "ACCA Counsellor Symposium 2016",
     categories: N,
     body: [
-      "Our honourable Principal, Maj (R) Manzur Hussain Qureshi, attended the ACCA Counsellor Symposium 2016 organised by ACCA Pakistan on Thursday the 24th November in Peshawar. It was a great platform to collectively brainstorm and answer some of the questions around emerging trends in education techniques and research, professional qualification and some new perspective regarding career options.",
+      "Our honourable Principal attended the ACCA Counsellor Symposium 2016 organised by ACCA Pakistan on Thursday the 24th November in Peshawar. It was a great platform to collectively brainstorm and answer some of the questions around emerging trends in education techniques and research, professional qualification and some new perspective regarding career options.",
     ],
   },
   {
@@ -828,7 +828,7 @@ export const newsPosts: NewsPost[] = [
     title: "Parents Day – October 2016",
     categories: N,
     body: [
-      "APS on Friday the 21st October held a marvellous gathering on its playground to conduct the Parents' Day. In line with prior year's practice, this year's event of Parents' Day kicked off with a presentation from the CEO, Mr. Ali Afridi, and a brief address from the Principal, Maj (R) Manzur Hussain Qureshi, followed by interactive discussions with the parents.",
+      "APS on Friday the 21st October held a marvellous gathering on its playground to conduct the Parents' Day. In line with prior year's practice, this year's event of Parents' Day kicked off with a presentation from the CEO, Mr. Ali Afridi, and a brief address from the Principal, followed by interactive discussions with the parents.",
     ],
   },
   {
@@ -922,17 +922,9 @@ export const newsPosts: NewsPost[] = [
       "Ali Public School continues to execute on its strategy of building the next generation school. We are pleased to announce the addition of 4 new vehicles bringing the total fleet size to 5.",
     ],
   },
-  {
-    slug: "we-welcome-our-new-principal",
-    path: "/2015/11/07/we-welcome-our-new-principal/",
-    image: "/wp-content/uploads/2015/11/principal-post-thumb.jpg",
-    date: "2015-11-07",
-    title: "We welcome our new principal",
-    categories: N,
-    body: [
-      "We are pleased to welcome our new Principal Maj (R) Manzur Hussain Qureshi. Major (R) Qureshi has solid and distinguished credentials in the field of education with over 14 years of high exposure experience in the most prestigious academic institutions of Pakistan. Having served our country with honour and dignity, he retired from Pak Army.",
-    ],
-  },
+  // The 7 Nov 2015 post welcoming the previous Principal was removed at the
+  // school's request (December 2026); its URL 301s to /principals-message/
+  // (src/data/legacy-routes.ts).
 ];
 
 // The hand-kept order above drifts in places (2018 especially); everything

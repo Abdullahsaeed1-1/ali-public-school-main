@@ -49,6 +49,7 @@ export const legacyRedirects: LegacyRedirect[] = [
   { source: "/author/admin/", destination: "/blog/", reason: "Author archive of every post" },
   { source: "/category/faculty/", destination: "/principals-message/", reason: "Only post is the Principal's message" },
   { source: "/2015/11/07/principal/", destination: "/principals-message/", reason: "Verified: the Principal's message, duplicated" },
+  { source: "/2015/11/07/we-welcome-our-new-principal/", destination: "/principals-message/", reason: "About the previous Principal; removed at the school's request (Dec 2026)" },
   { source: "/faculty/", destination: "/about-us/", reason: "Verified: short staff intro plus the Principal's message excerpt" },
   { source: "/policy-procedures/", destination: "/academics/", reason: "Verified empty; the policies are indexed from /academics/" },
   { source: "/vacancies-archive/", destination: "/careers/vacancies/", reason: "Verified: 2016 vacancies, long closed" },

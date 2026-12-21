@@ -110,8 +110,6 @@
 /wp-content/uploads/2018/01/Sports-Event-Nov-2017-14-300x225.jpg
 /wp-content/uploads/2018/06/play-ground-equipment.jpg
 /wp-content/uploads/2018/06/play-ground-equipment-300x225.jpg
-/wp-content/uploads/2015/06/l_201601132155491.jpg
-/wp-content/uploads/2015/06/l_201601132155491-300x225.jpg
 
 # picture galleries (till 2019)
 /wp-content/uploads/2017/04/ali-public-school-annual-founders-day-2017-01.jpg

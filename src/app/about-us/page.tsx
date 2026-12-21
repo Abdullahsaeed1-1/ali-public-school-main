@@ -59,7 +59,7 @@ export default function AboutPage() {
         items={[
           { label: "Welcome to Ali Public School", href: "/welcome-to-ali-public-school/" },
           ...aboutPages.map((page) => ({ label: page.title, href: page.path })),
-          { label: "Principal’s Message", href: "/principals-message/" },
+          { label: "Principals’ Messages", href: "/principals-message/" },
           { label: "Our Sections", href: "/campuses/" },
         ]}
       />

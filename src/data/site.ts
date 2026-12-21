@@ -109,18 +109,11 @@ export const site = {
    * who are WordPress template dummies sharing one identical bio. They are
    * never to appear on this site.
    */
+  //
+  // The two campus Principals live in `src/data/principals.ts`. The previous
+  // Principal has been removed from the site at the school's request.
   leadership: {
     ceo: { name: "Mr. Ali Afridi", role: "Chief Executive Officer" },
-    principal: {
-      name: "Maj (R) Manzur Hussain Qureshi",
-      role: "Principal",
-      // Reference 9.5, 7 Nov 2015.
-      since: 2015,
-      note: "A retired Pakistan Army officer with over 14 years' experience in the most prestigious academic institutions of Pakistan.",
-    },
-    // TODO: the Headmistress heads the Girls & Junior Section. The school has
-    // never published her name.
-    headmistress: { name: null, role: "Headmistress, Girls & Junior Section" },
   },
 
   /** Reference 9.1, 16 May 2022 — the school's parent/student portal. */
@@ -175,7 +168,7 @@ export const navLinks: NavLink[] = [
       { label: "Our Story", href: "/about-us/" },
       { label: "Welcome", href: "/welcome-to-ali-public-school/" },
       { label: "Overview", href: "/about-us/overview/" },
-      { label: "Principal's Message", href: "/principals-message/" },
+      { label: "Principals' Messages", href: "/principals-message/" },
       { label: "Our Sections", href: "/campuses/" },
       { label: "Careers", href: "/careers/" },
     ],

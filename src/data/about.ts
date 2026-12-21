@@ -53,19 +53,6 @@ export const coreValues = [
   },
 ] as const;
 
-/**
- * The Principal's message in full, verbatim (reference 2.3). MASTERPROMPT §4:
- * "This is one of the strongest pieces of writing the school has — give it a
- * real page, not a truncated card."
- */
-export const principalsMessage = [
-  "Ali Public School & College believes in providing every opportunity for its pupils to embrace academic, sporting and creative excellence within an aspirational and caring environment. An environment in which happiness is the key to an individual's success.",
-  "I am delighted to join Ali Public School and would like to take this opportunity for sharing my thoughts with the students, teachers, parents and all stakeholders of the School. Let me assure you that everyone at Ali Public School is fully committed to the cause of education. I would like each and every one of us to be the living embodiment of the School's operating motto of Quality in Everything. Our ultimate aim is to be the foundations for enlightenment and guidance in the right path. The management and teaching faculty is steadfast in its determination to make Ali Public School the best educational institution in Peshawar. I am confident that the parents, guardians and members of wider community are just as keen in realising this vision.",
-  "Ali Public School was founded to give children of this deprived part of Peshawar the opportunity to compete on equal footing with those who find themselves in more fortunate circumstances. I am asking all students and their parents to aim for higher achievements than pure academia. We must also strive for change based on virtues, and strong character building initiatives.",
-  "I am fully mindful of the socio-economic and geo-political realities that surround us, and their impact on our lives. Let us not forget that challenges we are currently facing will only be resolved by us and we must do so by developing world class human capital capabilities that would give us a competitive edge on all fronts.",
-  "As a Principal, I assure you that I shall lead from the front. I seek your support in ensuring we preserve unity among our ranks as a strong team in order to improve the standards of discipline and deliver the best quality education in Ali Public School. I wish you all a happy academic session and ask all students to study with full devotion whilst at the same time looking to my staff in helping dreams come true.",
-] as const;
-
 /** The school's own introduction (reference 2.4), in full. */
 export const introduction = [
   "Ali Public School was founded in 2012 as a high school set in the southern outskirts of Peshawar, on Kohat Road, and surrounded by the beautiful Masho Gaggar countryside. We offer a strong academic curriculum, broad co-curricular opportunities, excellent care and a clear sense of values. The School is now split into two sections: Girls & Junior Section and Boys & Senior Section. At the age of 3, we welcome our students in the Girls & Junior Section where boys and girls are co-educated up to age of 8. When boys reach the age of 9, in class 4, they move to the Boys & Senior Section whilst girls continue to stay in their own Section. Our pupils, both boys and girls, can now continue their education with us until completion of F.Sc. aged 18.",

@@ -45,7 +45,7 @@ export default async function AboutSubPage({
           .filter((other) => other.path !== page.path)
           .map((other) => ({ label: other.title, href: other.path })),
         { label: "Welcome to Ali Public School", href: "/welcome-to-ali-public-school/" },
-        { label: "Principal's Message", href: "/principals-message/" },
+        { label: "Principals' Messages", href: "/principals-message/" },
       ]}
     />
   );

@@ -1,12 +1,13 @@
 // PARKED — not rendered anywhere right now.
 //
-// This section is about the Chairman and the Principal — needs their two portraits.
+// This section shows the two campus Principals — needs their portraits.
 // Rather than fill it with whatever photograph happened to be to hand, it
 // has been taken off the page until the real ones arrive. Re-import it into
 // the page listed in PLAN.md when they do; the component still works.
 
 import Image from "next/image";
 import { Reveal } from "@/components/ui/Reveal";
+import { principals } from "@/data/principals";
 
 /**
  * P24 — Portrait strip.
@@ -22,14 +23,11 @@ import { Reveal } from "@/components/ui/Reveal";
  * two leadership figures the school has named. It should not be padded out
  * with students standing in as staff.
  */
-const people: { name: string; role: string; photo?: string }[] = [
-  // TODO: the Chairman's name is still to be supplied.
-  { name: "Chairman", role: "Chairman, Ali Public School & College" },
-  {
-    name: "Maj (R) Manzur Hussain Qureshi",
-    role: "Principal",
-  },
-];
+const people: { name: string; role: string; photo?: string }[] = principals.map((p) => ({
+  name: p.name,
+  role: `Principal, ${p.campus}`,
+  photo: p.photo,
+}));
 
 export function PortraitStrip() {
   return (

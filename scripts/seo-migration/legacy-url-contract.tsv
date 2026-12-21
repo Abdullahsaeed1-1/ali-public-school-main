@@ -4,7 +4,7 @@
 # path	expect	destination	note	canonical-of (variants only)
 /	200		legacy URL kept
 /2015/11/07/principal/	301	/principals-message/	
-/2015/11/07/we-welcome-our-new-principal/	200		news post
+/2015/11/07/we-welcome-our-new-principal/	301	/principals-message/	about the previous Principal; removed at the school's request
 /2015/12/22/announcement/	200		news post
 /2015/12/23/sporting-activities/	200		news post
 /2016/02/24/extenstion-in-aps-junior-school-premises/	200		news post

@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
-import { principalsMessage } from "@/data/about";
+import { introduction } from "@/data/about";
+import { principals } from "@/data/principals";
 import { site } from "@/data/site";
 import { buildMetadata } from "@/lib/metadata";
 
@@ -18,14 +18,13 @@ export const metadata: Metadata = buildMetadata({
 /**
  * The legacy welcome page — a Google sitelink under the homepage and a top-5
  * result for "Ali Public School Peshawar". Its text, verified against the live
- * page on 16 October 2026, is the school's motto paragraph followed by the
- * Principal's message; both are reproduced here as published (British
- * spelling of "fulfilment" aside). The portrait is the one the legacy page
- * used, mirrored at its original URL.
+ * page on 16 October 2026, was the school's motto paragraph followed by the
+ * previous Principal's message. The motto paragraph is kept as published
+ * (British spelling of "fulfilment" aside). The message and portrait were
+ * removed at the school's request (December 2026); the page now continues
+ * with the school's own introduction and links to the campus Principals.
  */
 export default function WelcomePage() {
-  const { principal } = site.leadership;
-
   return (
     <>
       <section className="bg-sand px-6 pb-4 pt-40">
@@ -63,32 +62,36 @@ export default function WelcomePage() {
             Public School becomes their choice.
           </p>
 
+          {/* The rest of the school's own INTRODUCTION (reference 2.4). It
+              replaces the previous Principal's message, removed at the
+              school's request, so the page keeps its substance. */}
+          <p className="mt-6 text-base leading-relaxed text-navy-ink/85">
+            {introduction[0]}
+          </p>
+          <p className="mt-6 text-base leading-relaxed text-navy-ink/85">
+            {introduction[2]} {introduction[3]}
+          </p>
+
           <h2 className="mt-14 font-display text-2xl font-semibold text-navy-ink">
-            Principal&rsquo;s Message
+            Messages from our Principals
           </h2>
-          <div className="mt-6 grid gap-8 md:grid-cols-[12rem_1fr]">
-            <Image
-              src="/wp-content/uploads/2015/06/l_201601132155491.jpg"
-              alt="Major Manzur, Principal, Ali Public School"
-              width={400}
-              height={300}
-              sizes="(min-width: 768px) 12rem, 100vw"
-              className="h-auto w-full rounded-2xl border border-navy-ink/10 md:w-48"
-            />
-            <div className="space-y-5 text-base leading-relaxed text-navy-ink/85">
-              {principalsMessage.slice(1).map((paragraph, i) => (
-                <p key={i}>{paragraph}</p>
-              ))}
-              <p className="pt-2">
-                <span className="block font-display text-lg font-semibold text-navy-ink">
-                  {principal.name}
-                </span>
-                <span className="font-sans text-xs font-semibold uppercase tracking-wider text-maroon">
-                  {principal.role}
-                </span>
-              </p>
-            </div>
-          </div>
+          <ul className="mt-6 grid gap-4 sm:grid-cols-2">
+            {principals.map((principal) => (
+              <li key={principal.id}>
+                <Link
+                  href={`/principals-message/#${principal.id}`}
+                  className="group block h-full rounded-2xl border border-navy-ink/10 bg-paper p-6 transition-colors duration-150 hover:border-maroon/40"
+                >
+                  <span className="block font-display text-lg font-semibold text-navy-ink group-hover:text-maroon">
+                    {principal.name}
+                  </span>
+                  <span className="mt-1 block font-sans text-xs font-semibold uppercase tracking-wider text-maroon">
+                    Principal, {principal.campus}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
 
           <div className="mt-14 flex flex-wrap gap-x-8 gap-y-3 font-sans text-xs font-semibold uppercase tracking-wider">
             <Link href="/about-us/overview/" className="text-maroon hover:underline">
