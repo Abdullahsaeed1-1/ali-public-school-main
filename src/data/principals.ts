@@ -6,10 +6,8 @@
  * entirely, his message and portrait included, at the school's request.
  * Do not bring that material back from APSCONTENTREFERENCE.md.
  *
- * ⚠️ STILL TO COME FROM THE SCHOOL (as of 21 December 2026):
- *   - Ms Ayesha Maqbali's own message (bio and photo are in)
- *   - Mrs Sarwat Zahoor's photograph (bio and message are in)
- *   - Ali Uncle's go-ahead: he decides when these profiles go live
+ * Complete as of 22 December 2026: both Principals' messages, bios and
+ * photographs are in, as each sent them.
  *
  * Every section of the site that shows a Principal reads this file, and
  * shows only what is filled in. A message or photo appears the moment it is
@@ -39,12 +37,21 @@ export const principals: Principal[] = [
   {
     // Name, qualifications and bio supplied by Ms Ayesha Maqbali herself,
     // 18 December 2026 (spelling set to British English, otherwise as sent).
-    // Photograph sent 21 December 2026 (cropped to 4:5 from the original).
-    // Still to come: her own first-person message.
+    // Photograph sent 21 December 2026 (cropped to 4:5 from the original);
+    // message sent 22 December 2026 (one typo fixed, otherwise as sent).
     id: "junior-and-girls-campus",
     name: "Ayesha Maqbali",
     campus: "Junior & Girls Campus",
     photo: "/photos/principals/ayesha-maqbali.jpg",
+    message: [
+      // Her one-line welcome joined to the first paragraph, as for the Boys Campus.
+      "It is a privilege to welcome you to Ali Public School, Junior & Girls Campus. Our vision is to nurture confident, disciplined, and responsible individuals who excel academically while upholding strong moral and ethical values.",
+      "We believe that education is not merely about academic achievement but also about character building, creativity, leadership, and lifelong learning.",
+      "At our campus, we are committed to providing a supportive, inclusive, and stimulating learning environment where every student is encouraged to explore their potential, develop critical thinking skills, and achieve excellence.",
+      "Through innovative teaching methodologies, activity-based learning, and a strong focus on personal development, we strive to prepare our students for the challenges of the future.",
+      "We believe that a strong partnership between parents, teachers, and the school is essential for the holistic development of every child.",
+      "Together, let us empower our students to become confident, compassionate, and successful individuals who contribute positively to society.",
+    ],
     qualifications: [
       "Master's Degree",
       "Diploma in Information Technology (DIT)",
@@ -61,10 +68,12 @@ export const principals: Principal[] = [
   },
   {
     // Bio and message supplied by Mrs Sarwat Zahoor herself, 21 December
-    // 2026 (British punctuation, otherwise as sent). Still to come: her photo.
+    // 2026 (British punctuation, otherwise as sent); photograph sent
+    // 22 December 2026 (cropped to 4:5 from the original).
     id: "boys-campus",
     name: "Sarwat Zahoor",
     campus: "Boys Campus",
+    photo: "/photos/principals/sarwat-zahoor.jpg",
     qualifications: ["Master's Degree", "Primary Teaching Certificate (PTC)"],
     experience:
       "19 years in education; at Ali Public School since 2017, Principal of the Boys Campus since June 2026",
