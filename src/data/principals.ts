@@ -37,12 +37,12 @@ export const principals: Principal[] = [
   {
     // Name, qualifications and bio supplied by Ms Ayesha Maqbali herself,
     // 18 December 2026 (spelling set to British English, otherwise as sent).
-    // Photograph sent 21 December 2026 (cropped to 4:5 from the original);
+    // Photograph replaced at her request, 23 December 2026 (cropped to 4:5);
     // message sent 22 December 2026 (one typo fixed, otherwise as sent).
     id: "junior-and-girls-campus",
     name: "Ayesha Maqbali",
     campus: "Junior & Girls Campus",
-    photo: "/photos/principals/ayesha-maqbali.jpg",
+    photo: "/photos/principals/ayesha-maqbali-desk.jpg",
     message: [
       // Her one-line welcome joined to the first paragraph, as for the Boys Campus.
       "It is a privilege to welcome you to Ali Public School, Junior & Girls Campus. Our vision is to nurture confident, disciplined, and responsible individuals who excel academically while upholding strong moral and ethical values.",
